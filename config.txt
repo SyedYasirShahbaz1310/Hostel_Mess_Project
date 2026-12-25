@@ -1,0 +1,6 @@
+dailyRate 150
+guestRate 201
+rebatePerDay 150
+lateFee 250
+totalDays 30
+holidays 2

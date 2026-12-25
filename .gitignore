@@ -1,0 +1,17 @@
+# Compiled programs (GitHub par .exe upload is not allowed)
+*.exe
+*.o
+
+# Backup files
+*.bak
+
+# Test ke middle  files
+students.csv
+wastage.csv
+monthly_bills.csv
+monthly_report.txt
+wastage_report.txt
+audit_log.txt
+
+# VS Code  local settings
+.vscode/
